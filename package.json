@@ -5,7 +5,6 @@
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-        
     "build": "ncc build src/main.js -o dist"
   },
   "repository": {
@@ -21,7 +20,7 @@
   },
   "homepage": "https://github.com/rabeb-boussaha/skills-write-javascript-actions#readme",
   "dependencies": {
-    "@actions/core": "^3.0.1",
+    "@actions/core": "^1.11.1",
     "request": "^2.88.2",
     "request-promise": "^4.2.6"
   },
